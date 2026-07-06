@@ -1,0 +1,9 @@
+# PHÂN TÍCH KIẾN TRÚC VÀ ĐỐI CHIẾU NGHIỆP VỤ HỆ THỐNG TEAM TASK MANAGER API
+
+#Tài liệu này phân tích chuyên sâu về mặt giải pháp kỹ thuật, tư duy thiết kế hệ thống và cơ chế kiểm soát dữ liệu biên nhằm đáp ứng trọn vẹn các tiêu chí của một API hệ thống chuẩn RESTful doanh nghiệp.
+
+#---
+
+## 1. Kiến Trúc Luồng Dữ Liệu Luân Chuyển (Data Flow & Transformation)
+
+#Hệ thống áp dụng chặt chẽ mô hình **DTO (Data Transfer Object)** nhằm phân tách hoàn toàn giữa tầng lưu trữ nội bộ (Internal Model) và tầng giao tiếp công khai phía Client (Public Response). Điều này giải quyết triệt để bài toán an toàn thông tin theo tiêu chuẩn OWASP.
